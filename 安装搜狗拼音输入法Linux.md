@@ -61,9 +61,13 @@ satisfy (￣ˇ￣)
 # 快捷键
 
 `Ctrl + Space` 切换输入法，感觉`Shift`键起同样的功能
+
 `Ctrl + .` 切换中文/英文标点
+
 `Ctrl + Shift + B` 切换虚拟键盘
+
 `Ctrl + Shift + F` 切换简体/繁体字
+
 `Shift + Space` 切换半角/全角符号
 
 # 问题
